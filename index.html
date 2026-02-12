@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will you be my Valentine?</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating hearts (injected by JS for quantity, styled in CSS) -->
+  <div class="hearts-bg" aria-hidden="true">
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+    <span class="heart">♥</span>
+  </div>
+
+  <!-- Main ask screen -->
+  <main id="ask-screen" class="screen active">
+    <div class="container py-4 py-md-5">
+      <div class="row justify-content-center">
+        <div class="col-11 col-sm-10 col-md-8 col-lg-6 text-center">
+          <div class="gif-wrap mb-3 mb-md-4">
+            <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTdsc2w2ZDNxNjY1ODk4bXNiZ3Q2Z2Z0MjZndWppOXh1M2NndmRwYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wvYNSqBAMDVx8CEYkt/giphy.gif" alt="" class="img-fluid rounded-4 shadow-sm main-gif">
+          </div>
+          <h1 class="question mb-4">Emma, will you be my Valentine?</h1>
+          <div class="buttons-wrap d-flex flex-wrap justify-content-center gap-3 mb-4">
+            <button type="button" id="btn-yes" class="btn btn-yes btn-lg px-4 py-3">Yes!</button>
+            <button type="button" id="btn-no" class="btn btn-no btn-lg px-4 py-3">No</button>
+          </div>
+          <div id="no-message-wrap" class="no-message-wrap min-h-message">
+            <p id="no-message" class="no-message text-muted"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Final "yes" screen -->
+  <section id="yes-screen" class="screen" aria-hidden="true">
+    <div class="container py-4 py-md-5 d-flex flex-column align-items-center justify-content-center min-vh-100">
+      <div class="col-11 col-sm-10 col-md-8 col-lg-6 text-center">
+        <div class="yes-gif-wrap mb-4">
+          <img id="yes-gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGM1eXNpNzdjZDgzYnhkZ3U1Z3pyc212Y2w1YWpkcXJkdzg5OHpsYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OfkGZ5H2H3f8Y/giphy.gif" alt="" class="img-fluid rounded-4 shadow yes-gif">
+        </div>
+        <h2 id="yes-message" class="yes-message mb-0">LETS GOOOOO!!! Best decision ever!! I love you! Happy Valentine's Day! 💕</h2>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
